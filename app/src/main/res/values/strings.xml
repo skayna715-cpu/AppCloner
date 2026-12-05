@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">مستنسخ التطبيقات</string>
+    <string name="create_profile">إنشاء بيئة الاستنساخ</string>
+    <string name="status_need_profile">لاستنساخ التطبيقات، أنشئ أولاً بيئة الاستنساخ (الملف الشخصي للعمل).</string>
+    <string name="status_ready">اختر التطبيق الذي تريد استنساخه:</string>
+    <string name="status_in_profile">هذه نسخة داخل بيئة الاستنساخ. افتح التطبيق الأصلي من الشاشة الرئيسية لاختيار التطبيقات.</string>
+    <string name="clone">استنساخ</string>
+    <string name="clone_ok">تم الاستنساخ. ابحث عن النسخة بأيقونة الحقيبة في قائمة التطبيقات.</string>
+    <string name="clone_failed">فشل الاستنساخ</string>
+    <string name="not_profile">غير مسموح خارج بيئة الاستنساخ</string>
+    <string name="provision_failed">لم يكتمل إنشاء بيئة الاستنساخ</string>
+    <string name="provision_unsupported">هذا الهاتف لا يدعم إنشاء ملف شخصي للعمل</string>
+</resources>
